@@ -17,7 +17,7 @@ export function CustomFabricCTA() {
   return (
     <section
       ref={ref}
-      className="relative isolate overflow-hidden border-y border-white/10 bg-[#111111] py-14 text-white sm:py-20"
+      className="relative isolate overflow-hidden border-y border-white/10 bg-[#111111] py-12 text-white sm:py-16"
       aria-labelledby="custom-heading"
     >
       <motion.div className="absolute inset-[-12%] -z-10" style={{ y }}>
@@ -29,41 +29,39 @@ export function CustomFabricCTA() {
         <motion.div
           initial={{ opacity: 0, y: reduce ? 0 : 12 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.4 }}
+          viewport={{ once: true, amount: 0.15 }}
           transition={{ duration: 0.5, ease: EASE }}
         >
           <span className="dot-titl">Custom Fabric Development</span>
         </motion.div>
 
-        <div className="overflow-hidden">
-          <motion.h2
-            id="custom-heading"
-            initial={{ y: reduce ? 0 : '110%', opacity: reduce ? 0 : 1 }}
-            whileInView={{ y: '0%', opacity: 1 }}
-            viewport={{ once: true, amount: 0.4 }}
-            transition={{ duration: 0.9, ease: EASE, delay: 0.08 }}
-            className="font-display mx-auto mt-6 max-w-4xl text-[2.25rem] uppercase leading-[1.08] text-white sm:text-[3.5rem]"
-          >
-            Looking for a <span className="text-stroke [--stroke-bg:#111111]">Custom</span> Fabric?
-          </motion.h2>
-        </div>
+        <motion.h2
+          id="custom-heading"
+          initial={{ opacity: 0, y: reduce ? 0 : 18 }}
+          whileInView={{ opacity: 1, y: 0 }}
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ duration: 0.65, ease: EASE, delay: 0.06 }}
+          className="font-display mx-auto mt-5 max-w-4xl text-[2.25rem] uppercase leading-[1.08] text-white sm:text-[3.5rem]"
+        >
+          Looking for a <span className="text-stroke [--stroke-bg:#111111]">Custom</span> Fabric?
+        </motion.h2>
 
         <motion.p
-          initial={{ opacity: 0, y: reduce ? 0 : 16 }}
+          initial={{ opacity: 0, y: reduce ? 0 : 14 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.4 }}
-          transition={{ duration: 0.6, ease: EASE, delay: 0.2 }}
-          className="mx-auto mt-5 max-w-xl text-[0.98rem] leading-relaxed text-[#cccccc]"
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ duration: 0.55, ease: EASE, delay: 0.14 }}
+          className="mx-auto mt-4 max-w-xl text-[0.98rem] leading-relaxed text-[#cccccc]"
         >
           Share your fabric requirements with our team and let us help you develop the right solution.
         </motion.p>
 
         <motion.ul
-          className="mx-auto mt-10 flex max-w-3xl flex-wrap justify-center gap-2.5"
+          className="mx-auto mt-7 flex max-w-3xl flex-wrap justify-center gap-2.5"
           initial="hidden"
           whileInView="show"
-          viewport={{ once: true, amount: 0.3 }}
-          variants={{ hidden: {}, show: { transition: { staggerChildren: 0.06, delayChildren: 0.24 } } }}
+          viewport={{ once: true, amount: 0.15 }}
+          variants={{ hidden: {}, show: { transition: { staggerChildren: 0.05, delayChildren: 0.18 } } }}
         >
           {customFabricSpecs.map((spec) => (
             <motion.li
@@ -82,9 +80,9 @@ export function CustomFabricCTA() {
         <motion.div
           initial={{ opacity: 0, y: reduce ? 0 : 14 }}
           whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true, amount: 0.3 }}
-          transition={{ duration: 0.55, ease: EASE, delay: 0.45 }}
-          className="mt-10"
+          viewport={{ once: true, amount: 0.15 }}
+          transition={{ duration: 0.5, ease: EASE, delay: 0.3 }}
+          className="mt-8"
         >
           <button
             type="button"
