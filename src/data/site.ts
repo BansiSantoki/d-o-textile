@@ -30,7 +30,7 @@ export const site = {
 };
 
 export const seo = {
-  title: `${site.name} — Premium Fabrics. Precision Manufacturing.`,
+  title: 'Raisha — Elegance in Every Weave',
   description: site.description,
   ogImage: '/toWEBP/product-01.webp'
 

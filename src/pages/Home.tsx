@@ -5,7 +5,6 @@ import { CategoriesSection } from '../components/sections/CategoriesSection';
 import { AboutSection } from '../components/sections/AboutSection';
 import { ManufacturingTimeline } from '../components/sections/ManufacturingTimeline';
 import { CustomFabricCTA } from '../components/sections/CustomFabricCTA';
-import { ApplicationsSection } from '../components/sections/ApplicationsSection';
 import { WhyChooseUs } from '../components/sections/WhyChooseUs';
 import { FaqSection } from '../components/sections/FaqSection';
 import { ContactSection } from '../components/sections/ContactSection';
@@ -25,7 +24,6 @@ export function Home() {
       <CategoriesSection />
       <ManufacturingTimeline />
       <StatsSection />
-      <ApplicationsSection />
       <WhyChooseUs />
       <CustomFabricCTA />
       <FaqSection previewLimit={5} />

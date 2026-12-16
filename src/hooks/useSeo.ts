@@ -1,5 +1,5 @@
 import { useEffect } from 'react';
-import { seo, site } from '../data/site';
+import { seo } from '../data/site';
 
 interface SeoOptions {
   title?: string;
@@ -20,7 +20,7 @@ const setMeta = (selector: string, attr: 'name' | 'property', key: string, conte
 /** Sets document title, description and Open Graph tags per page. */
 export function useSeo({ title, description, image }: SeoOptions = {}) {
   useEffect(() => {
-    const fullTitle = title ? `${title} — ${site.name}` : seo.title;
+    const fullTitle = title ? `${title} — Raisha` : seo.title;
     const desc = description ?? seo.description;
     const img = image ?? seo.ogImage;
 
