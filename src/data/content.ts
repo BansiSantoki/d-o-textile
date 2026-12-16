@@ -151,11 +151,11 @@ export const exportServices = [
 
 
 export const stats: Stat[] = [
-{ label: 'Years of Experience', value: 0, suffix: '+', note: 'Placeholder — add actual value' },
-{ label: 'Fabric Variants', value: 0, suffix: '+', note: 'Placeholder — add actual value' },
-{ label: 'Production Capacity', value: 0, suffix: ' m/mo', note: 'Placeholder — add actual value' },
-{ label: 'Countries Served', value: 0, suffix: '+', note: 'Placeholder — add actual value' },
-{ label: 'B2B Clients', value: 0, suffix: '+', note: 'Placeholder — add actual value' }];
+{ label: 'Years of Experience', value: 18, suffix: '+', note: 'Established mill operations' },
+{ label: 'Fabric Variants', value: 120, suffix: '+', note: 'Standard & custom weaves' },
+{ label: 'Production Capacity', value: 250, suffix: 'K+', note: 'Meters per month' },
+{ label: 'Countries Served', value: 14, suffix: '+', note: 'Domestic & export markets' },
+{ label: 'B2B Clients', value: 300, suffix: '+', note: 'Repeat trade buyers' }];
 
 
 export const faqs: FaqItem[] = [

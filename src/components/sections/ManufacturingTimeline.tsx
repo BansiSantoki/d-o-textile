@@ -55,7 +55,7 @@ export function ManufacturingTimeline({ topOffset = false }: ManufacturingTimeli
                   aria-hidden="true"
                 />
                 <div className="absolute bottom-6 left-6 right-6">
-                  <span className="text-stroke-gold font-display text-4xl font-bold">{activeStep.number}</span>
+                  <span className="text-stroke-gold-overlay font-display text-4xl font-bold">{activeStep.number}</span>
                   <h3 className="font-display mt-1 text-2xl text-white">{activeStep.title}</h3>
                   <p className="mt-2 text-sm leading-relaxed text-[#dddddd]">{activeStep.description}</p>
                 </div>
@@ -81,7 +81,7 @@ export function ManufacturingTimeline({ topOffset = false }: ManufacturingTimeli
                       <div className="flex items-start gap-4 sm:gap-6">
                         <span
                           className={`font-display text-2xl font-bold transition-colors sm:text-3xl ${
-                            isActive ? 'text-gold-light' : 'text-stroke opacity-60 group-hover:opacity-100'
+                            isActive ? 'text-gold-light' : 'text-stroke [--stroke-bg:#161616] opacity-60 group-hover:opacity-100'
                           }`}
                         >
                           {step.number}

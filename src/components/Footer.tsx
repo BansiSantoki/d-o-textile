@@ -29,7 +29,7 @@ export function Footer() {
           className="group mb-10 flex flex-wrap items-center justify-between gap-6 rounded-2xl border border-white/10 bg-[#161616] px-6 py-6 transition-all duration-500 hover:border-gold/50 sm:px-10 sm:py-8"
         >
           <h2 className="font-display text-4xl font-bold uppercase tracking-tight text-white sm:text-6xl lg:text-7xl">
-            Let&apos;s <span className="text-stroke transition-colors duration-300 group-hover:text-gold-light">Discuss</span>
+            Let&apos;s <span className="text-stroke [--stroke-bg:#161616] transition-colors duration-300 group-hover:text-gold-light">Discuss</span>
           </h2>
           <span className="flex h-16 w-16 items-center justify-center rounded-full border border-white/25 text-white transition-all duration-500 group-hover:rotate-45 group-hover:border-gold group-hover:bg-gold group-hover:text-[#111] sm:h-20 sm:w-20">
             <ArrowUpRightIcon className="h-7 w-7 sm:h-9 sm:w-9" />

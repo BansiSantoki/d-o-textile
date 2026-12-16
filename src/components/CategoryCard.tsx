@@ -37,7 +37,7 @@ export function CategoryCard({ category, index = 0 }: { category: Category; inde
               className="absolute inset-0 bg-gradient-to-t from-[#111]/85 via-transparent to-transparent"
               aria-hidden="true"
             />
-            <span className="text-stroke font-display absolute right-4 top-3 text-4xl font-bold transition-transform duration-500 group-hover:-translate-y-1">
+            <span className="text-stroke-overlay font-display absolute right-4 top-3 text-4xl font-bold transition-transform duration-500 group-hover:-translate-y-1">
               {category.number}
             </span>
             <h3 className="font-display absolute bottom-3.5 left-4 right-4 truncate text-xl leading-tight text-white drop-shadow transition-colors duration-300 group-hover:text-gold-light">

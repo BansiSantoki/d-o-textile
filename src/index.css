@@ -49,11 +49,23 @@ body {
 }
 
 .text-stroke {
+  color: var(--stroke-bg, #1d1d1d);
+  -webkit-text-stroke: 2px rgba(255, 255, 255, 0.85);
+  paint-order: stroke fill;
+}
+
+.text-stroke-gold {
+  color: var(--stroke-bg, #161616);
+  -webkit-text-stroke: 2px #B79A68;
+  paint-order: stroke fill;
+}
+
+.text-stroke-overlay {
   color: transparent;
   -webkit-text-stroke: 1px rgba(255, 255, 255, 0.85);
 }
 
-.text-stroke-gold {
+.text-stroke-gold-overlay {
   color: transparent;
   -webkit-text-stroke: 1px #B79A68;
 }

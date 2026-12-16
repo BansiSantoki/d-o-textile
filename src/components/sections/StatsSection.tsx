@@ -3,8 +3,7 @@ import { Counter } from '../Counter';
 import { RevealItem, StaggerGroup } from '../Reveal';
 
 /**
- * SomTexFab .numbers.crev-num layout: large alternating solid & stroked display numbers
- * with subtle architectural framing boxes.
+ * SomTexFab .numbers.crev-num layout: large alternating solid & stroked display numbers.
  */
 export function StatsSection() {
   return (
@@ -13,11 +12,7 @@ export function StatsSection() {
         <StaggerGroup className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-5" gap={0.08}>
           {stats.map((stat, idx) => (
             <RevealItem key={stat.label} y={16}>
-              <div className="relative pl-6">
-                <span
-                  aria-hidden="true"
-                  className="pointer-events-none absolute -bottom-3 -top-3 left-0 w-20 border-2 border-white/[0.04]"
-                />
+              <div className="relative">
                 <p
                   className={`font-display relative text-[2.8rem] font-extrabold leading-none sm:text-[3.6rem] ${
                     idx % 2 === 0 ? 'text-stroke' : 'text-white'

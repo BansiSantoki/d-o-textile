@@ -1,3 +1,5 @@
+import type { CSSProperties } from 'react';
+
 interface MarqueeBandProps {
   items: string[];
   variant?: 'default' | 'accent';
@@ -14,6 +16,7 @@ export function MarqueeBand({ items, variant = 'default' }: MarqueeBandProps) {
       className={`overflow-hidden border-y border-white/10 py-3.5 sm:py-4 ${
         variant === 'accent' ? 'bg-obsidian-sub' : 'bg-[#151515]'
       }`}
+      style={{ '--stroke-bg': variant === 'accent' ? '#161616' : '#151515' } as CSSProperties}
       aria-hidden="true"
     >
       <div className="marq-track items-center">

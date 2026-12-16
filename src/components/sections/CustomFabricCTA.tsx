@@ -44,7 +44,7 @@ export function CustomFabricCTA() {
             transition={{ duration: 0.9, ease: EASE, delay: 0.08 }}
             className="font-display mx-auto mt-6 max-w-4xl text-[2.25rem] uppercase leading-[1.08] text-white sm:text-[3.5rem]"
           >
-            Looking for a <span className="text-stroke">Custom</span> Fabric?
+            Looking for a <span className="text-stroke [--stroke-bg:#111111]">Custom</span> Fabric?
           </motion.h2>
         </div>
 

@@ -31,7 +31,7 @@ function CircleCategoryItem({ category }: { category: Category }) {
             className="pointer-events-none absolute inset-0 rounded-full bg-gradient-to-t from-[#111]/70 via-transparent to-transparent"
             aria-hidden="true"
           />
-          <span className="text-stroke font-display absolute left-1/2 top-3 -translate-x-1/2 text-2xl font-bold opacity-90 transition-transform duration-500 group-hover:scale-110">
+          <span className="text-stroke-overlay font-display absolute left-1/2 top-3 -translate-x-1/2 text-2xl font-bold opacity-90 transition-transform duration-500 group-hover:scale-110">
             {category.number}
           </span>
         </div>
