@@ -74,7 +74,7 @@ export function Hero() {
       ref={ref}
       onMouseMove={handleStageMove}
       onMouseLeave={handleStageLeave}
-      className="som-lines relative overflow-hidden bg-[#1d1d1d] pb-12 pt-[100px] text-white sm:pb-16 sm:pt-[116px]"
+      className="relative overflow-hidden bg-[#1d1d1d] pb-12 pt-[100px] text-white sm:pb-16 sm:pt-[116px]"
       aria-label="Introduction"
     >
       <div className="pointer-events-none absolute inset-0 opacity-35" aria-hidden="true">

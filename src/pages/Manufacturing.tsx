@@ -1,4 +1,3 @@
-import { PageHeader } from '../components/PageHeader';
 import { ManufacturingTimeline } from '../components/sections/ManufacturingTimeline';
 import { QualitySection } from '../components/sections/QualitySection';
 import { CustomFabricCTA } from '../components/sections/CustomFabricCTA';
@@ -13,14 +12,7 @@ export function Manufacturing() {
 
   return (
     <main>
-      <PageHeader
-        eyebrow="Manufacturing"
-        title="From raw material to dispatch"
-        description="Six controlled stages, each checked against the approved specification before the fabric moves forward."
-        crumbs={[{ label: 'Home', to: '/' }, { label: 'Manufacturing' }]}
-      />
-
-      <ManufacturingTimeline />
+      <ManufacturingTimeline topOffset />
       <QualitySection />
       <CustomFabricCTA />
     </main>

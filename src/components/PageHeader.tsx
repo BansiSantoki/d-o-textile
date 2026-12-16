@@ -19,7 +19,7 @@ export function PageHeader({ eyebrow, title, description, crumbs = [] }: PageHea
   const reduce = useReducedMotion();
 
   return (
-    <header className="som-lines relative overflow-hidden border-b border-white/10 bg-[#161616] pb-10 pt-[104px] text-white sm:pb-14 sm:pt-[118px]">
+    <header className="relative overflow-hidden border-b border-white/10 bg-[#161616] pb-10 pt-[104px] text-white sm:pb-14 sm:pt-[118px]">
 
       <div className="relative mx-auto max-w-shell px-5 sm:px-8">
         {crumbs.length > 0 && (

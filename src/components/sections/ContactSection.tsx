@@ -34,7 +34,13 @@ const inputCls =
   'w-full rounded-lg border border-white/15 bg-[#1d1d1d] px-3.5 py-2.5 text-sm text-white placeholder:text-white/40 transition-colors duration-200 focus:border-gold focus:outline-none';
 const lblCls = 'mb-1.5 block text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-white/70';
 
-export function ContactSection({ showInlineForm = false }: { showInlineForm?: boolean }) {
+export function ContactSection({
+  showInlineForm = false,
+  topOffset = false,
+}: {
+  showInlineForm?: boolean;
+  topOffset?: boolean;
+}) {
   const reduce = useReducedMotion();
   const { openInquiry } = useInquiry();
   const [form, setForm] = useState<InlineFormState>(EMPTY_FORM);
@@ -93,7 +99,12 @@ export function ContactSection({ showInlineForm = false }: { showInlineForm?: bo
   };
 
   return (
-    <section className="som-lines bg-[#1d1d1d] py-12 text-white sm:py-16" aria-labelledby="contact-heading">
+    <section
+      className={`bg-[#1d1d1d] text-white ${
+        topOffset ? 'pb-12 pt-[104px] sm:pb-16 sm:pt-[118px]' : 'py-12 sm:py-16'
+      }`}
+      aria-labelledby="contact-heading"
+    >
       <div className="mx-auto max-w-shell px-5 sm:px-8">
         <SectionHeading
           eyebrow="Contact"

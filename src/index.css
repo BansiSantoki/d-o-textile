@@ -98,16 +98,6 @@ body {
   font-weight: 600;
 }
 
-/* Architectural subtle vertical background lines */
-.som-lines {
-  background-image: linear-gradient(
-    to right,
-    rgba(255, 255, 255, 0.04) 1px,
-    transparent 1px
-  );
-  background-size: 25% 100%;
-}
-
 /* Marquee animation */
 @keyframes marqScroll {
   0% {

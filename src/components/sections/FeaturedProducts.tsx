@@ -18,7 +18,7 @@ export function FeaturedProducts({ limit = 6 }: { limit?: number }) {
   const stripX = useTransform(scrollYProgress, [0, 1], reduce ? ['0%', '0%'] : ['2%', '-10%']);
 
   return (
-    <section className="som-lines bg-[#1d1d1d] py-20 text-white sm:py-28" aria-labelledby="featured-heading">
+    <section className="bg-[#1d1d1d] py-20 text-white sm:py-28" aria-labelledby="featured-heading">
       <div className="mx-auto max-w-shell px-5 sm:px-8">
         <div className="flex flex-col gap-6 sm:flex-row sm:items-end sm:justify-between">
           <SectionHeading

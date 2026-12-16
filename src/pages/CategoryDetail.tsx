@@ -56,7 +56,7 @@ export function CategoryDetail() {
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Categories', to: '/categories' }, { label: category.name }]}
       />
 
-      <section className="som-lines bg-[#1d1d1d] py-14 text-white sm:py-20" aria-label={`${category.name} products`}>
+      <section className="bg-[#1d1d1d] py-14 text-white sm:py-20" aria-label={`${category.name} products`}>
         <div className="mx-auto max-w-shell px-5 sm:px-8">
           <motion.div
             initial={{ clipPath: reduce ? 'inset(0%)' : 'inset(0% 0% 100% 0%)', opacity: reduce ? 0 : 1 }}

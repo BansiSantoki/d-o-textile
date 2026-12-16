@@ -21,7 +21,7 @@ export function CategoriesPage() {
         crumbs={[{ label: 'Home', to: '/' }, { label: 'Categories' }]}
       />
 
-      <section className="som-lines bg-[#1d1d1d] py-16 text-white sm:py-20" aria-label="Fabric categories">
+      <section className="bg-[#1d1d1d] py-16 text-white sm:py-20" aria-label="Fabric categories">
         <div className="mx-auto max-w-shell px-5 sm:px-8">
           <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {categories.map((category, i) => (

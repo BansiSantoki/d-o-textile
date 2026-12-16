@@ -74,9 +74,18 @@ function RouteMap() {
   );
 }
 
-export function ExportSection() {
+interface ExportSectionProps {
+  topOffset?: boolean;
+}
+
+export function ExportSection({ topOffset = false }: ExportSectionProps) {
   return (
-    <section className="som-lines bg-[#1d1d1d] py-12 text-white sm:py-16" aria-labelledby="export-heading">
+    <section
+      className={`bg-[#1d1d1d] text-white ${
+        topOffset ? 'pb-12 pt-[104px] sm:pb-16 sm:pt-[118px]' : 'py-12 sm:py-16'
+      }`}
+      aria-labelledby="export-heading"
+    >
       <div className="mx-auto grid max-w-shell grid-cols-1 items-center gap-8 px-5 sm:px-8 lg:grid-cols-2 lg:gap-12">
         <div>
           <SectionHeading

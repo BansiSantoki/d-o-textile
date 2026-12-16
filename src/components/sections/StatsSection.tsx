@@ -8,7 +8,7 @@ import { RevealItem, StaggerGroup } from '../Reveal';
  */
 export function StatsSection() {
   return (
-    <section className="som-lines border-y border-white/10 bg-[#1d1d1d] py-10 text-white sm:py-14" aria-label="Business statistics">
+    <section className="border-y border-white/10 bg-[#1d1d1d] py-10 text-white sm:py-14" aria-label="Business statistics">
       <div className="mx-auto max-w-shell px-5 sm:px-8">
         <StaggerGroup className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-5" gap={0.08}>
           {stats.map((stat, idx) => (

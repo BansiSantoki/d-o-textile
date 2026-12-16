@@ -17,7 +17,7 @@ export function AboutSection({ showCta = true }: { showCta?: boolean }) {
   const parallaxY = useTransform(scrollYProgress, [0, 1], reduce ? ['0%', '0%'] : ['-5%', '5%']);
 
   return (
-    <section ref={ref} className="som-lines relative overflow-hidden bg-[#1d1d1d] py-12 text-white sm:py-16" aria-labelledby="about-heading">
+    <section ref={ref} className="relative overflow-hidden bg-[#1d1d1d] py-12 text-white sm:py-16" aria-labelledby="about-heading">
       <div className="mx-auto max-w-shell px-5 sm:px-8">
         {/* Top Row: Clean 5/7 split */}
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start lg:gap-10">

@@ -10,13 +10,22 @@ import { EASE } from '../../utils/motion';
  * SomTexFab-inspired interactive tabbed manufacturing showcase:
  * clicking any of the 6 production stages reveals its imagery and specification note.
  */
-export function ManufacturingTimeline() {
+interface ManufacturingTimelineProps {
+  topOffset?: boolean;
+}
+
+export function ManufacturingTimeline({ topOffset = false }: ManufacturingTimelineProps) {
   const [activeIdx, setActiveIdx] = useState(0);
   const reduce = useReducedMotion();
   const activeStep = manufacturingSteps[activeIdx];
 
   return (
-    <section className="border-y border-white/10 bg-[#161616] py-12 text-white sm:py-16" aria-labelledby="manufacturing-heading">
+    <section
+      className={`border-y border-white/10 bg-[#161616] text-white ${
+        topOffset ? 'pb-12 pt-[104px] sm:pb-16 sm:pt-[118px]' : 'py-12 sm:py-16'
+      }`}
+      aria-labelledby="manufacturing-heading"
+    >
       <div className="mx-auto max-w-shell px-5 sm:px-8">
         <SectionHeading
           eyebrow="Manufacturing Process"

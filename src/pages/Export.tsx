@@ -1,4 +1,3 @@
-import { PageHeader } from '../components/PageHeader';
 import { ExportSection } from '../components/sections/ExportSection';
 import { FaqSection } from '../components/sections/FaqSection';
 import { ContactSection } from '../components/sections/ContactSection';
@@ -13,14 +12,7 @@ export function Export() {
 
   return (
     <main>
-      <PageHeader
-        eyebrow="Export & Logistics"
-        title="Coordinated dispatch, domestic and overseas"
-        description="Samples, bulk dispatch and documentation coordinated with your team and your nominated forwarder. Terms confirmed per order."
-        crumbs={[{ label: 'Home', to: '/' }, { label: 'Export & Logistics' }]}
-      />
-
-      <ExportSection />
+      <ExportSection topOffset />
       <FaqSection previewLimit={5} />
       <ContactSection />
     </main>

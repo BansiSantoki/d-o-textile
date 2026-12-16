@@ -162,7 +162,7 @@ export function ProductDetail() {
         ]}
       />
 
-      <section className="som-lines bg-[#1d1d1d] py-14 text-white sm:py-20" aria-label="Fabric details">
+      <section className="bg-[#1d1d1d] py-14 text-white sm:py-20" aria-label="Fabric details">
         <div className="mx-auto grid max-w-shell grid-cols-1 gap-10 px-5 sm:px-8 lg:grid-cols-2 lg:gap-16">
           <motion.div
             initial={{ opacity: 0, scale: reduce ? 1 : 0.97 }}

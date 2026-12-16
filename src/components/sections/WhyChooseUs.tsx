@@ -8,7 +8,7 @@ export function WhyChooseUs() {
   const reduce = useReducedMotion();
 
   return (
-    <section className="som-lines bg-[#1d1d1d] py-12 text-white sm:py-16" aria-labelledby="why-heading">
+    <section className="bg-[#1d1d1d] py-12 text-white sm:py-16" aria-labelledby="why-heading">
       <div className="mx-auto max-w-shell px-5 sm:px-8">
         <SectionHeading
           eyebrow="Why Us"

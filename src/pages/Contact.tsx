@@ -1,4 +1,3 @@
-import { PageHeader } from '../components/PageHeader';
 import { ContactSection } from '../components/sections/ContactSection';
 import { FaqSection } from '../components/sections/FaqSection';
 import { useSeo } from '../hooks/useSeo';
@@ -12,14 +11,7 @@ export function Contact() {
 
   return (
     <main>
-      <PageHeader
-        eyebrow="Contact"
-        title="Send us your requirement"
-        description="WhatsApp is the fastest route and is monitored during business hours. No online ordering or payments take place on this site."
-        crumbs={[{ label: 'Home', to: '/' }, { label: 'Contact' }]}
-      />
-
-      <ContactSection showInlineForm />
+      <ContactSection showInlineForm topOffset />
       <FaqSection previewLimit={5} />
     </main>
   );
