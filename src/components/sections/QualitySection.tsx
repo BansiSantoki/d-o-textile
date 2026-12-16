@@ -7,11 +7,20 @@ import { EASE } from '../../utils/motion';
 
 const QUALITY_IMAGE = '/toWEBP/product-13.webp';
 
-export function QualitySection() {
+interface QualitySectionProps {
+  topOffset?: boolean;
+}
+
+export function QualitySection({ topOffset = false }: QualitySectionProps) {
   const reduce = useReducedMotion();
 
   return (
-    <section className="border-y border-white/10 bg-[#161616] py-12 text-white sm:py-16" aria-labelledby="quality-heading">
+    <section
+      className={`border-y border-white/10 bg-[#161616] text-white ${
+        topOffset ? 'pb-12 pt-[104px] sm:pb-16 sm:pt-[118px]' : 'py-12 sm:py-16'
+      }`}
+      aria-labelledby="quality-heading"
+    >
       <div className="mx-auto grid max-w-shell grid-cols-1 items-start gap-8 px-5 sm:px-8 lg:grid-cols-2 lg:gap-12">
         <div className="lg:sticky lg:top-24">
           <Reveal y={12} duration={0.5}>

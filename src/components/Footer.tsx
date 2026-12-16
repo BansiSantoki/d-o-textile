@@ -5,7 +5,6 @@ import { categories } from '../data/categories';
 import { Logo } from './Logo';
 import { WhatsAppIcon } from './WhatsAppIcon';
 import { StaggerGroup, RevealItem } from './Reveal';
-import { ThreadLines } from './ThreadLines';
 import { generalMessage, whatsappUrl } from '../utils/whatsapp';
 
 const companyLinks = [
@@ -22,7 +21,6 @@ const companyLinks = [
 export function Footer() {
   return (
     <footer className="relative overflow-hidden border-t border-white/10 bg-[#111111] text-white">
-      <ThreadLines count={9} color="rgba(255,255,255,0.04)" />
 
       <div className="relative mx-auto max-w-shell px-5 pb-8 pt-12 sm:px-8 sm:pt-14">
         {/* SomTexFab Signature Giant Callout Box */}

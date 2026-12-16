@@ -2,7 +2,6 @@ import { useRef } from 'react';
 import { motion, useReducedMotion, useScroll, useTransform } from 'framer-motion';
 import { ArrowRightIcon } from 'lucide-react';
 import { customFabricSpecs } from '../../data/content';
-import { ThreadLines } from '../ThreadLines';
 import { useInquiry } from '../../contexts/InquiryContext';
 import { EASE } from '../../utils/motion';
 
@@ -25,7 +24,6 @@ export function CustomFabricCTA() {
         <img src={BG} alt="" aria-hidden="true" className="h-full w-full object-cover opacity-20" />
       </motion.div>
       <div className="absolute inset-0 -z-10 bg-[#111111]/75" aria-hidden="true" />
-      <ThreadLines count={8} color="rgba(255,255,255,0.05)" />
 
       <div className="relative mx-auto max-w-shell px-5 text-center sm:px-8">
         <motion.div

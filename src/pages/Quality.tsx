@@ -1,4 +1,3 @@
-import { PageHeader } from '../components/PageHeader';
 import { QualitySection } from '../components/sections/QualitySection';
 import { WhyChooseUs } from '../components/sections/WhyChooseUs';
 import { FaqSection } from '../components/sections/FaqSection';
@@ -14,14 +13,7 @@ export function Quality() {
 
   return (
     <main>
-      <PageHeader
-        eyebrow="Quality Assurance"
-        title="Quality Is Built Into Every Meter."
-        description="Checks happen while the fabric is on the loom and again before it is packed — so deviations are caught inside the lot, not after delivery."
-        crumbs={[{ label: 'Home', to: '/' }, { label: 'Quality' }]}
-      />
-
-      <QualitySection />
+      <QualitySection topOffset />
       <WhyChooseUs />
       <FaqSection previewLimit={5} />
       <CustomFabricCTA />

@@ -1,7 +1,6 @@
 import { Link } from 'react-router-dom';
 import { ChevronRightIcon } from 'lucide-react';
 import { motion, useReducedMotion } from 'framer-motion';
-import { ThreadLines } from './ThreadLines';
 import { EASE } from '../utils/motion';
 
 interface Crumb {
@@ -21,7 +20,6 @@ export function PageHeader({ eyebrow, title, description, crumbs = [] }: PageHea
 
   return (
     <header className="som-lines relative overflow-hidden border-b border-white/10 bg-[#161616] pb-10 pt-[104px] text-white sm:pb-14 sm:pt-[118px]">
-      <ThreadLines count={5} color="rgba(255,255,255,0.04)" />
 
       <div className="relative mx-auto max-w-shell px-5 sm:px-8">
         {crumbs.length > 0 && (
