@@ -1,4 +1,3 @@
-import { PageHeader } from '../components/PageHeader';
 import { AboutSection } from '../components/sections/AboutSection';
 import { StatsSection } from '../components/sections/StatsSection';
 import { WhyChooseUs } from '../components/sections/WhyChooseUs';
@@ -33,14 +32,7 @@ export function About() {
 
   return (
     <main>
-      <PageHeader
-        eyebrow="About Us"
-        title="Built around the specification"
-        description="We work with buyers who need a construction produced correctly, consistently, and on a schedule they can plan around."
-        crumbs={[{ label: 'Home', to: '/' }, { label: 'About Us' }]}
-      />
-
-      <AboutSection showCta={false} />
+      <AboutSection showCta={false} topOffset />
 
       <section className="border-y border-white/10 bg-[#161616] py-16 text-white sm:py-24" aria-label="Mission, Vision and Approach">
         <div className="mx-auto max-w-shell px-5 sm:px-8">

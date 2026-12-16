@@ -9,12 +9,12 @@ export function StatsSection() {
   return (
     <section className="border-y border-white/10 bg-[#1d1d1d] py-10 text-white sm:py-14" aria-label="Business statistics">
       <div className="mx-auto max-w-shell px-5 sm:px-8">
-        <StaggerGroup className="grid grid-cols-2 gap-8 sm:grid-cols-3 lg:grid-cols-5" gap={0.08}>
+        <StaggerGroup className="grid grid-cols-2 gap-6 sm:grid-cols-3 sm:gap-8 lg:grid-cols-5" gap={0.08}>
           {stats.map((stat, idx) => (
             <RevealItem key={stat.label} y={16}>
               <div className="relative">
                 <p
-                  className={`font-display relative text-[2.8rem] font-extrabold leading-none sm:text-[3.6rem] ${
+                  className={`font-display relative text-[2.15rem] font-extrabold leading-none min-[400px]:text-[2.6rem] sm:text-[3.4rem] ${
                     idx % 2 === 0 ? 'text-stroke' : 'text-white'
                   }`}
                 >

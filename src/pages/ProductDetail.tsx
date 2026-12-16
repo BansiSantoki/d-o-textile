@@ -198,10 +198,10 @@ export function ProductDetail() {
                     hidden: { opacity: 0, y: reduce ? 0 : 8 },
                     show: { opacity: 1, y: 0, transition: { duration: 0.35, ease: EASE } },
                   }}
-                  className="grid grid-cols-[9.5rem_1fr] gap-4 py-3.5 text-[0.88rem] sm:grid-cols-[11rem_1fr]"
+                  className="grid grid-cols-[7.5rem_1fr] gap-3 py-3.5 text-[0.88rem] sm:grid-cols-[11rem_1fr] sm:gap-4"
                 >
                   <dt className="text-[0.68rem] font-semibold uppercase tracking-[0.14em] text-white/50">{label}</dt>
-                  <dd className={`font-medium ${value === 'To be confirmed' ? 'italic text-white/50' : 'text-white'}`}>
+                  <dd className={`min-w-0 break-words font-medium ${value === 'To be confirmed' ? 'italic text-white/50' : 'text-white'}`}>
                     {value}
                   </dd>
                 </motion.div>
@@ -304,7 +304,7 @@ export function ProductDetail() {
       {related.length > 0 && (
         <section className="border-t border-white/10 bg-[#161616] py-16 text-white sm:py-20" aria-labelledby="related-heading">
           <div className="mx-auto max-w-shell px-5 sm:px-8">
-            <div className="flex items-end justify-between gap-6">
+            <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between sm:gap-6">
               <h2 id="related-heading" className="font-display text-[1.85rem] leading-tight text-white sm:text-[2.3rem]">
                 More in {product.category}
               </h2>

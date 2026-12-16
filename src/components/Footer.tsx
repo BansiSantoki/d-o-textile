@@ -66,7 +66,7 @@ export function Footer() {
                   className="flex items-start gap-2.5 transition-colors duration-300 hover:text-gold-light"
                 >
                   <MailIcon className="mt-0.5 h-4 w-4 shrink-0 text-gold" />
-                  <span className="underline underline-offset-4">{site.email}</span>
+                  <span className="break-all underline underline-offset-4">{site.email}</span>
                 </a>
               </li>
               <li className="flex items-start gap-2.5">

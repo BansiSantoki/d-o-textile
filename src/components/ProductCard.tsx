@@ -42,10 +42,10 @@ export function ProductCard({ product, index = 0 }: { product: Product; index?: 
             </h3>
           </Link>
 
-          <div className="mt-3.5 grid grid-cols-3 gap-2">
+          <div className="mt-3.5 grid grid-cols-3 gap-1.5 sm:gap-2">
             <Link
               to={`/products/${product.slug}`}
-              className="inline-flex items-center justify-center gap-1 rounded-full border border-white/20 px-2.5 py-2 text-[0.7rem] font-semibold text-white transition-all duration-300 hover:border-white hover:bg-white hover:text-[#111]"
+              className="inline-flex items-center justify-center gap-1 rounded-full border border-white/20 px-1.5 py-2 text-[0.65rem] font-semibold text-white transition-all duration-300 hover:border-white hover:bg-white hover:text-[#111] sm:px-2.5 sm:text-[0.7rem]"
             >
               Explore
               <ArrowUpRightIcon className="h-3 w-3 shrink-0" />
@@ -61,7 +61,7 @@ export function ProductCard({ product, index = 0 }: { product: Product; index?: 
                   width: product.width,
                 })
               }
-              className="inline-flex items-center justify-center rounded-full bg-gold px-2.5 py-2 text-[0.7rem] font-semibold text-[#111] transition-all duration-300 hover:bg-gold-light"
+              className="inline-flex items-center justify-center rounded-full bg-gold px-1.5 py-2 text-[0.65rem] font-semibold text-[#111] transition-all duration-300 hover:bg-gold-light sm:px-2.5 sm:text-[0.7rem]"
             >
               Inquiry
             </button>
@@ -71,7 +71,7 @@ export function ProductCard({ product, index = 0 }: { product: Product; index?: 
               target="_blank"
               rel="noopener noreferrer"
               aria-label={`WhatsApp inquiry for ${product.name}`}
-              className="inline-flex items-center justify-center gap-1 rounded-full bg-[#1FA855] px-2.5 py-2 text-[0.7rem] font-semibold text-white transition-all duration-300 hover:bg-[#188a45]"
+              className="inline-flex items-center justify-center gap-1 rounded-full bg-[#1FA855] px-1.5 py-2 text-[0.65rem] font-semibold text-white transition-all duration-300 hover:bg-[#188a45] sm:px-2.5 sm:text-[0.7rem]"
             >
               <WhatsAppIcon className="h-3 w-3 shrink-0" />
               WhatsApp

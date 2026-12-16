@@ -81,9 +81,12 @@ body {
   position: relative;
   display: inline-flex;
   align-items: center;
+  justify-content: center;
   gap: 0.65rem;
-  padding: 0.45rem 1.35rem;
+  max-width: 100%;
+  padding: 0.45rem 1.15rem;
   font-size: 0.6875rem;
+  text-align: center;
   text-transform: uppercase;
   letter-spacing: 0.16em;
   font-weight: 600;
@@ -95,6 +98,7 @@ body {
 .dot-titl::before,
 .dot-titl::after {
   content: '';
+  flex-shrink: 0;
   width: 5px;
   height: 5px;
   border-radius: 9999px;

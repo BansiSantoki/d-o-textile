@@ -10,14 +10,20 @@ import { EASE } from '../../utils/motion';
 const ABOUT_PRIMARY = '/toWEBP/product-18.webp';
 const ABOUT_SECONDARY = '/toWEBP/product-06.webp';
 
-export function AboutSection({ showCta = true }: { showCta?: boolean }) {
+export function AboutSection({ showCta = true, topOffset = false }: { showCta?: boolean; topOffset?: boolean }) {
   const ref = useRef<HTMLElement>(null);
   const reduce = useReducedMotion();
   const { scrollYProgress } = useScroll({ target: ref, offset: ['start end', 'end start'] });
   const parallaxY = useTransform(scrollYProgress, [0, 1], reduce ? ['0%', '0%'] : ['-5%', '5%']);
 
   return (
-    <section ref={ref} className="relative overflow-hidden bg-[#1d1d1d] py-12 text-white sm:py-16" aria-labelledby="about-heading">
+    <section
+      ref={ref}
+      className={`relative overflow-hidden bg-[#1d1d1d] text-white ${
+        topOffset ? 'pb-12 pt-[104px] sm:pb-16 sm:pt-[118px]' : 'py-12 sm:py-16'
+      }`}
+      aria-labelledby="about-heading"
+    >
       <div className="mx-auto max-w-shell px-5 sm:px-8">
         {/* Top Row: Clean 5/7 split */}
         <div className="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:items-start lg:gap-10">

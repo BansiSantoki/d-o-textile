@@ -6,13 +6,18 @@ import { SectionHeading } from '../SectionHeading';
 import { ButtonLink } from '../Button';
 import { EASE } from '../../utils/motion';
 
-export function FaqSection({ previewLimit }: { previewLimit?: number }) {
+export function FaqSection({ previewLimit, topOffset = false }: { previewLimit?: number; topOffset?: boolean }) {
   const [open, setOpen] = useState<number | null>(0);
   const reduce = useReducedMotion();
   const list = previewLimit ? faqs.slice(0, previewLimit) : faqs;
 
   return (
-    <section className="border-y border-white/10 bg-[#161616] py-12 text-white sm:py-16" aria-labelledby="faq-heading">
+    <section
+      className={`border-y border-white/10 bg-[#161616] text-white ${
+        topOffset ? 'pb-12 pt-[104px] sm:pb-16 sm:pt-[118px]' : 'py-12 sm:py-16'
+      }`}
+      aria-labelledby="faq-heading"
+    >
       <div className="mx-auto grid max-w-shell grid-cols-1 gap-8 px-5 sm:px-8 lg:grid-cols-[0.82fr_1.18fr] lg:gap-12">
         <div>
           <SectionHeading

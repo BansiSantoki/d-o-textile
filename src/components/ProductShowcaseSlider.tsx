@@ -53,7 +53,7 @@ export function ProductShowcaseSlider({ items }: ProductShowcaseSliderProps) {
   return (
     <section
       aria-label="Interactive product showcase"
-      className="relative min-h-[calc(100vh-78px)] mt-[78px] overflow-hidden border-b border-white/10 bg-[#181818] text-white"
+      className="relative mt-[78px] overflow-hidden border-b border-white/10 bg-[#181818] text-white lg:min-h-[calc(100vh-78px)]"
     >
       {/* Right Sweeping Curved Fabric Visual (Click to open next product) */}
       <div
@@ -67,7 +67,7 @@ export function ProductShowcaseSlider({ items }: ProductShowcaseSliderProps) {
           }
         }}
         aria-label={`Viewing ${current.name}. Click to open next product`}
-        className="group relative h-[48vh] w-full cursor-pointer overflow-hidden lg:absolute lg:inset-y-0 lg:right-0 lg:h-full lg:w-[70%]"
+        className="group relative aspect-[4/3] max-h-[38vh] w-full cursor-pointer overflow-hidden sm:aspect-[16/10] sm:max-h-[44vh] lg:absolute lg:inset-y-0 lg:right-0 lg:aspect-auto lg:h-full lg:max-h-none lg:w-[70%]"
       >
         <div
           className="h-full w-full overflow-hidden lg:[clip-path:circle(82%_at_86%_42%)]"
@@ -97,11 +97,11 @@ export function ProductShowcaseSlider({ items }: ProductShowcaseSliderProps) {
       </div>
 
       {/* Left Editorial Content + Bottom Oval Counter + Bottom-Right Arrows */}
-      <div className="relative z-10 mx-auto flex min-h-[calc(100vh-78px)] max-w-shell flex-col justify-between px-5 py-10 sm:px-8 lg:pointer-events-none lg:py-12">
+      <div className="relative z-10 mx-auto flex max-w-shell flex-col justify-between px-5 py-6 sm:px-8 sm:py-8 lg:pointer-events-none lg:min-h-[calc(100vh-78px)] lg:py-12">
         <div className="hidden lg:block" aria-hidden="true" />
 
         {/* Left Info Block */}
-        <div className="pointer-events-auto max-w-md py-4 lg:py-0">
+        <div className="pointer-events-auto max-w-md">
           <AnimatePresence mode="wait">
             <motion.div
               key={current.id}
@@ -159,7 +159,7 @@ export function ProductShowcaseSlider({ items }: ProductShowcaseSliderProps) {
         </div>
 
         {/* Bottom Controls Bar: Oval Counter (Left) + Arrows (Right) */}
-        <div className="pointer-events-auto mt-8 flex items-center justify-between gap-4 lg:mt-0">
+        <div className="pointer-events-auto mt-6 flex items-center justify-between gap-4 lg:mt-0">
           <div className="inline-flex items-center rounded-full border border-white/35 bg-[#181818]/80 px-5 py-2 text-xs font-semibold tracking-[0.22em] text-white/90 backdrop-blur">
             {pad2(safeIndex + 1)} — {pad3(total)}
           </div>

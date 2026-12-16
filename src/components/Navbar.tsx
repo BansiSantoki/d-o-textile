@@ -78,7 +78,7 @@ export function Navbar() {
                     <NavLink
                       to={link.to}
                       onClick={() => triggerPageLoader()}
-                      className="group relative flex items-center gap-1 whitespace-nowrap px-2.5 py-2 text-[0.75rem] font-semibold uppercase tracking-[0.08em] text-white/85 transition-colors duration-200 hover:text-white xl:px-3"
+                      className="group relative flex items-center gap-1 whitespace-nowrap px-2 py-2 text-[0.68rem] font-semibold uppercase tracking-[0.06em] text-white/85 transition-colors duration-200 hover:text-white xl:px-3 xl:text-[0.75rem] xl:tracking-[0.08em]"
                     >
                       {({ isActive }) => (
                         <>
@@ -141,7 +141,7 @@ export function Navbar() {
                   key={link.to}
                   to={link.to}
                   onClick={() => triggerPageLoader()}
-                  className="group relative block whitespace-nowrap px-2.5 py-2 text-[0.75rem] font-semibold uppercase tracking-[0.08em] text-white/85 transition-colors duration-200 hover:text-white xl:px-3"
+                  className="group relative block whitespace-nowrap px-2 py-2 text-[0.68rem] font-semibold uppercase tracking-[0.06em] text-white/85 transition-colors duration-200 hover:text-white xl:px-3 xl:text-[0.75rem] xl:tracking-[0.08em]"
                 >
                   {({ isActive }) => (
                     <>

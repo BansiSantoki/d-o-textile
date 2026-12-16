@@ -100,7 +100,7 @@ export function Hero() {
               </span>
             </motion.div>
 
-            <h1 className="font-display text-[2.35rem] font-extrabold uppercase leading-[1.04] tracking-[0.02em] text-white sm:text-[3.75rem] lg:text-[4.65rem]">
+            <h1 className="font-display text-[1.75rem] font-extrabold uppercase leading-[1.06] tracking-[0.02em] text-white min-[400px]:text-[2.15rem] sm:text-[3.5rem] lg:text-[4.5rem]">
               <span className="block overflow-hidden">
                 <motion.span
                   className="block"
