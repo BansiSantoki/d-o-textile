@@ -175,7 +175,7 @@ export function Navbar() {
               onClick={() => openInquiry()}
               className="group inline-flex items-center gap-1.5 whitespace-nowrap rounded-full bg-gold px-4 py-2 text-[0.72rem] font-semibold uppercase tracking-wider text-[#111] transition-all duration-300 hover:bg-gold-light"
             >
-              "Inquiry Now
+              Inquiry Now
               <ArrowUpRightIcon className="h-3.5 w-3.5 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
             </button>
           </div>
