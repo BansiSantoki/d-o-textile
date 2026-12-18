@@ -1,7 +1,6 @@
 import { PageHeader } from '../components/PageHeader';
 import { CategoryCard } from '../components/CategoryCard';
 import { CustomFabricCTA } from '../components/sections/CustomFabricCTA';
-import { ApplicationsSection } from '../components/sections/ApplicationsSection';
 import { categories } from '../data/categories';
 import { useSeo } from '../hooks/useSeo';
 
@@ -31,7 +30,6 @@ export function CategoriesPage() {
         </div>
       </section>
 
-      <ApplicationsSection />
       <CustomFabricCTA />
     </main>
   );

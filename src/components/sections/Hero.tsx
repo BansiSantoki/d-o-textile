@@ -5,7 +5,6 @@ import { Button, ButtonAnchor, ButtonLink } from '../Button';
 import { WhatsAppIcon } from '../WhatsAppIcon';
 import { FabricCanvas3D } from '../FabricCanvas3D';
 import { trustBadges } from '../../data/content';
-import { site } from '../../data/site';
 import { useInquiry } from '../../contexts/InquiryContext';
 import { generalMessage, whatsappUrl } from '../../utils/whatsapp';
 import { EASE } from '../../utils/motion';
@@ -94,9 +93,7 @@ export function Hero() {
               transition={{ duration: 0.45, ease: EASE }}
               className="mb-4"
             >
-              <span className="dot-titl">
-                {site.name} · {site.tagline}
-              </span>
+              <span className="dot-titl">Raisha Elegance in Every Weave</span>
             </motion.div>
 
             <h1 className="font-display text-[1.75rem] font-extrabold uppercase leading-[1.06] tracking-[0.02em] text-white min-[400px]:text-[2.15rem] sm:text-[3.25rem] lg:text-[3.6rem] xl:text-[4.2rem]">
