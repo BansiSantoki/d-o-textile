@@ -1,8 +1,8 @@
 import { useEffect, useRef, useState } from 'react';
 import { useLocation } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
+import { site } from '../data/site';
 
-const letters = ['R', 'A', 'I', 'S', 'H', 'A'];
 const LOADER_EVENT = 'maravelle:page-transition';
 
 export function triggerPageLoader() {
@@ -52,22 +52,19 @@ export function PageLoader() {
           animate={{ y: '0%', opacity: 1 }}
           exit={{ y: '-100%', opacity: 1, transition: { duration: 0.55, ease: [0.22, 1, 0.36, 1] } }}
         >
-          <div className="flex items-center gap-3 sm:gap-5">
-            {letters.map((char, i) => (
-              <motion.span
-                key={`${char}-${i}`}
-                initial={{ opacity: 0.25, y: 8 }}
-                animate={{ opacity: [0.25, 1, 0.45], y: 0 }}
-                transition={{ duration: 0.85, repeat: Infinity, delay: i * 0.05 }}
-                className="font-display text-lg font-semibold uppercase tracking-[0.25em] text-white sm:text-2xl"
-              >
-                {char}
-              </motion.span>
-            ))}
-          </div>
-          <p className="mt-4 text-[0.65rem] font-semibold uppercase tracking-[0.35em] text-gold">
-            Elegance in Every Weave
-          </p>
+          <motion.div
+            initial={{ opacity: 0, scale: 0.94, y: 8 }}
+            animate={{ opacity: 1, scale: 1, y: 0 }}
+            transition={{ duration: 0.45, ease: [0.22, 1, 0.36, 1] }}
+            className="flex flex-col items-center px-6"
+          >
+            <img
+              src="/images/raisha-logo-dark.png"
+              alt={`${site.name} logo`}
+              className="h-28 w-auto object-contain sm:h-36"
+            />
+            <div className="gold-shimmer-line mt-6 h-[2px] w-32 rounded-full sm:w-40" aria-hidden="true" />
+          </motion.div>
         </motion.div>
       )}
     </AnimatePresence>

@@ -8,7 +8,7 @@ export const manufacturingSteps: ProcessStep[] = [
   title: 'Raw Material Selection',
   description:
   'Yarn and raw material are selected against the agreed construction, with lot details recorded before production is released.',
-  image: "/toWEBP/product-03.webp"
+  image: '/images/manufacturing/raw-material.jpg'
 
 },
 {

@@ -11,19 +11,24 @@ import { EASE } from '../../utils/motion';
 
 const SHOWROOM_LAYERS = [
   {
-    src: '/toWEBP/product-01.webp',
-    label: 'Fine Woven Finish',
-    alt: 'Luminous woven textile drape from Maravelle Textiles collection',
+    src: '/images/hero/hero-01.jpg',
+    label: 'Mill Production & Swatches',
+    alt: 'Pastel dyed woven fabrics draped on workshop table with thread cones and shade cards',
   },
   {
-    src: '/toWEBP/product-02.webp',
-    label: 'Lustrous Gold Weave',
-    alt: 'Champagne metallic-toned woven fabric sample',
+    src: '/images/hero/hero-02.jpg',
+    label: 'Soft Pastel Drapes',
+    alt: 'Flowing ivory, taupe, blush, and lavender fabrics beside rolled fabric bolts',
   },
   {
-    src: '/toWEBP/product-03.webp',
-    label: 'Textured Crepe Drape',
-    alt: 'Ivory textured textile folds showing weave structure',
+    src: '/images/hero/hero-03.jpg',
+    label: 'Lustrous Satin Palette',
+    alt: 'Layered pastel satin weaves showing smooth sheen and supple drape',
+  },
+  {
+    src: '/images/hero/hero-04.jpg',
+    label: 'Curated Colorways',
+    alt: 'Flat-lay arrangement of pastel woven textile swatches in six shades',
   },
 ];
 
@@ -33,7 +38,7 @@ export function Hero() {
   const { openInquiry } = useInquiry();
   const [activeLayer, setActiveLayer] = useState(0);
 
-  // Automatically cycle through the 3 hero fabric images one by one
+  // Automatically cycle through the 4 hero fabric images one by one
   useEffect(() => {
     if (reduce) return;
     const timer = window.setInterval(() => {
@@ -141,7 +146,7 @@ export function Hero() {
           </motion.div>
         </div>
 
-        {/* Compact 2-Column Content & Auto-Cycling 3-Image Showcase (Zero Empty Gap) */}
+        {/* Compact 2-Column Content & Auto-Cycling 4-Image Showcase (Zero Empty Gap) */}
         <div className="perspective-stage mt-8 grid grid-cols-1 items-center gap-8 lg:grid-cols-12 lg:gap-10">
           {/* Left Column: Supporting Text, CTAs, Mill Capabilities, Inquiry Note */}
           <div className="flex flex-col justify-between gap-6 lg:col-span-5">
@@ -190,7 +195,7 @@ export function Hero() {
             </div>
           </div>
 
-          {/* Right Column: Auto-Blinking / Crossfading 3-Image Textile Showcase */}
+          {/* Right Column: Auto-Blinking / Crossfading 4-Image Textile Showcase */}
           <motion.div
             style={{
               rotateX: stageRotateX,

@@ -7,8 +7,8 @@ import { ButtonLink } from '../Button';
 import { Tilt3DCard } from '../Tilt3DCard';
 import { EASE } from '../../utils/motion';
 
-const ABOUT_PRIMARY = '/toWEBP/product-18.webp';
-const ABOUT_SECONDARY = '/toWEBP/product-06.webp';
+const ABOUT_PRIMARY = '/images/about/about-01.jpg';
+const ABOUT_SECONDARY = '/images/about/about-02.jpg';
 
 export function AboutSection({ showCta = true, topOffset = false }: { showCta?: boolean; topOffset?: boolean }) {
   const ref = useRef<HTMLElement>(null);
@@ -73,7 +73,7 @@ export function AboutSection({ showCta = true, topOffset = false }: { showCta?: 
                   <motion.div style={{ y: parallaxY }} className="aspect-[16/11]">
                     <img
                       src={ABOUT_PRIMARY}
-                      alt="Warm woven textile folds showcasing Maravelle Textiles fabric finish"
+                      alt="Luminous pink woven textile drape showcasing Raisha fabric finish"
                       loading="lazy"
                       className="h-full w-full object-cover"
                     />
@@ -91,7 +91,7 @@ export function AboutSection({ showCta = true, topOffset = false }: { showCta?: 
                 <div className="aspect-square">
                   <img
                     src={ABOUT_SECONDARY}
-                    alt="Close-up fabric weave texture"
+                    alt="Sheer blush striped sequin textile weave texture"
                     loading="lazy"
                     className="h-full w-full object-cover"
                   />
