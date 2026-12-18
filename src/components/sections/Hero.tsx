@@ -1,7 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
-import { Link } from 'react-router-dom';
 import { AnimatePresence, motion, useMotionValue, useReducedMotion, useScroll, useSpring, useTransform } from 'framer-motion';
-import { ArrowRightIcon, ArrowUpRightIcon, FileTextIcon, LayersIcon } from 'lucide-react';
+import { ArrowRightIcon, FileTextIcon, LayersIcon } from 'lucide-react';
 import { Button, ButtonAnchor, ButtonLink } from '../Button';
 import { WhatsAppIcon } from '../WhatsAppIcon';
 import { FabricCanvas3D } from '../FabricCanvas3D';
@@ -86,9 +85,9 @@ export function Hero() {
       />
 
       <div className="relative mx-auto max-w-shell px-5 sm:px-8">
-        {/* Top Headline Row + Rotating Circular Badge */}
-        <div className="grid grid-cols-1 items-center gap-6 lg:grid-cols-12">
-          <div className="lg:col-span-9">
+        {/* Top Headline Row + D.O Textile Group Brand Showcase */}
+        <div className="grid grid-cols-1 items-center gap-6 lg:grid-cols-12 lg:gap-8">
+          <div className="lg:col-span-7">
             <motion.div
               initial={{ opacity: 0, y: reduce ? 0 : 10 }}
               animate={{ opacity: 1, y: 0 }}
@@ -100,7 +99,7 @@ export function Hero() {
               </span>
             </motion.div>
 
-            <h1 className="font-display text-[1.75rem] font-extrabold uppercase leading-[1.06] tracking-[0.02em] text-white min-[400px]:text-[2.15rem] sm:text-[3.5rem] lg:text-[4.5rem]">
+            <h1 className="font-display text-[1.75rem] font-extrabold uppercase leading-[1.06] tracking-[0.02em] text-white min-[400px]:text-[2.15rem] sm:text-[3.25rem] lg:text-[3.6rem] xl:text-[4.2rem]">
               <span className="block overflow-hidden">
                 <motion.span
                   className="block"
@@ -125,30 +124,24 @@ export function Hero() {
             </h1>
           </div>
 
-          <div className="hidden justify-end lg:col-span-3 lg:flex">
-            <Link
-              to="/products"
-              aria-label="Explore More Fabrics"
-              className="group relative flex h-36 w-36 items-center justify-center rounded-full border border-white/25 transition-colors duration-300 hover:border-gold"
-            >
-              <div className="spin-slow absolute inset-1.5">
-                <svg viewBox="0 0 200 200" className="h-full w-full">
-                  <defs>
-                    <path
-                      id="maravelleTextCircle"
-                      d="M 100, 100 m -74, 0 a 74,74 0 1,1 148,0 a 74,74 0 1,1 -148,0"
-                    />
-                  </defs>
-                  <text fill="#ffffff" fontSize="14.5" fontWeight="600" letterSpacing="5.5" className="uppercase">
-                    <textPath href="#maravelleTextCircle">EXPLORE MORE - EXPLORE MORE -</textPath>
-                  </text>
-                </svg>
-              </div>
-              <span className="flex h-14 w-14 items-center justify-center rounded-full border border-white/25 bg-[#161616] text-white transition-all duration-300 group-hover:scale-110 group-hover:border-gold group-hover:bg-gold group-hover:text-[#111]">
-                <ArrowUpRightIcon className="h-5 w-5" />
-              </span>
-            </Link>
-          </div>
+          <motion.div
+            initial={{ opacity: 0, y: reduce ? 0 : 16, scale: reduce ? 1 : 0.98 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            transition={{ duration: 0.75, ease: EASE, delay: 0.2 }}
+            className="mx-auto w-full max-w-[460px] lg:col-span-5 lg:max-w-none"
+          >
+            <div className="relative overflow-hidden rounded-2xl border border-white/15 bg-[#141414]/85 px-2 shadow-lift ring-1 ring-inset ring-gold/15 backdrop-blur-md sm:px-4">
+              <div
+                className="pointer-events-none absolute inset-0 bg-[radial-gradient(circle_at_50%_38%,rgba(183,154,104,0.12),transparent_70%)]"
+                aria-hidden="true"
+              />
+              <img
+                src="/images/do-textile-group-logo.png"
+                alt="D.O Textile Group of Company — Raisha Tex, Varne Fabrics, and Raisha Fab"
+                className="relative z-10 -mb-[20%] -mt-[17%] block h-auto w-full select-none object-contain"
+              />
+            </div>
+          </motion.div>
         </div>
 
         {/* Compact 2-Column Content & Auto-Cycling 3-Image Showcase (Zero Empty Gap) */}
