@@ -1,10 +1,10 @@
 import { Link } from 'react-router-dom';
-import { ArrowUpRightIcon, MailIcon, MapPinIcon, PhoneIcon } from 'lucide-react';
+import { ArrowUpRightIcon, ClockIcon, MailIcon, MapPinIcon, PhoneIcon } from 'lucide-react';
 import { site, WHATSAPP_NUMBER } from '../data/site';
-import { categories } from '../data/categories';
 import { Logo } from './Logo';
 import { WhatsAppIcon } from './WhatsAppIcon';
 import { StaggerGroup, RevealItem } from './Reveal';
+import { useInquiry } from '../contexts/InquiryContext';
 import { generalMessage, whatsappUrl } from '../utils/whatsapp';
 
 const companyLinks = [
@@ -19,6 +19,8 @@ const companyLinks = [
 ];
 
 export function Footer() {
+  const { openInquiry } = useInquiry();
+
   return (
     <footer className="relative overflow-hidden border-t border-white/10 bg-[#111111] text-white">
 
@@ -36,30 +38,21 @@ export function Footer() {
           </span>
         </Link>
 
-        <StaggerGroup className="grid grid-cols-1 gap-10 sm:grid-cols-2 lg:grid-cols-4" gap={0.1}>
-          <RevealItem>
+        <StaggerGroup className="grid grid-cols-1 gap-10 md:grid-cols-2 lg:grid-cols-12 lg:gap-10" gap={0.1}>
+          <RevealItem className="lg:col-span-4">
             <Link to="/" aria-label="Go to homepage" className="inline-block transition-opacity hover:opacity-95">
               <Logo size="footer" />
             </Link>
             <p className="mt-5 text-sm leading-relaxed text-[#bbbbbb]">{site.description}</p>
-            <div className="mt-5 space-y-2 text-xs leading-relaxed text-white/65">
-              <p className="flex items-start gap-2.5">
-                <MapPinIcon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" />
-                <span>{site.addressLines.join(', ')}</span>
-              </p>
-              <div className="border-t border-white/10 pt-2.5 text-xs text-white/60">
-                {site.hours.map((h) => (
-                  <p key={h.day}>
-                    <span className="text-white/85">{h.day}:</span> {h.time}
-                  </p>
-                ))}
-              </div>
-            </div>
+            <p className="mt-5 flex items-start gap-2.5 border-t border-white/10 pt-4 text-xs leading-relaxed text-white/70">
+              <MapPinIcon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" />
+              <span>{site.addressLines.join(', ')}</span>
+            </p>
           </RevealItem>
 
-          <RevealItem>
+          <RevealItem className="lg:col-span-4">
             <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-white">Say Hello</h3>
-            <ul className="mt-5 space-y-4 text-sm text-[#cccccc]">
+            <ul className="mt-5 space-y-3.5 text-sm text-[#cccccc]">
               <li>
                 <a
                   href={`mailto:${site.email}`}
@@ -97,42 +90,46 @@ export function Footer() {
                 </a>
               </li>
             </ul>
+            <div className="mt-5 flex items-start gap-2.5 border-t border-white/10 pt-4 text-xs leading-relaxed text-white/60">
+              <ClockIcon className="mt-0.5 h-3.5 w-3.5 shrink-0 text-gold" />
+              <div className="space-y-1">
+                {site.hours.map((h) => (
+                  <p key={h.day}>
+                    <span className="text-white/85">{h.day}:</span> {h.time}
+                  </p>
+                ))}
+              </div>
+            </div>
           </RevealItem>
 
-          <RevealItem>
-            <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-white">Fabric Range</h3>
-            <ul className="mt-5 space-y-2.5">
-              {categories.map((c) => (
-                <li key={c.id}>
-                  <Link
-                    to={`/categories/${c.slug}`}
-                    className="text-sm text-[#bbbbbb] transition-colors duration-300 hover:text-gold-light"
-                  >
-                    {c.name}
-                  </Link>
-                </li>
-              ))}
-            </ul>
-          </RevealItem>
-
-          <RevealItem>
+          <RevealItem className="md:col-span-2 lg:col-span-4">
             <h3 className="text-xs font-semibold uppercase tracking-[0.2em] text-white">Quick Links</h3>
-            <ul className="mt-5 grid grid-cols-2 gap-x-4 gap-y-2.5 sm:grid-cols-1">
+            <ul className="mt-5 grid grid-cols-2 gap-x-6 gap-y-3">
               {companyLinks.map((link) => (
                 <li key={link.to}>
                   <Link
                     to={link.to}
-                    className="text-sm text-[#bbbbbb] transition-colors duration-300 hover:text-gold-light"
+                    className="inline-flex items-center gap-1 text-sm text-[#bbbbbb] transition-colors duration-300 hover:text-gold-light"
                   >
                     {link.label}
                   </Link>
                 </li>
               ))}
             </ul>
+            <div className="mt-6 border-t border-white/10 pt-4">
+              <button
+                type="button"
+                onClick={() => openInquiry()}
+                className="group inline-flex w-full items-center justify-between rounded-xl border border-white/15 bg-[#161616] px-4 py-2.5 text-xs font-semibold uppercase tracking-[0.14em] text-white transition-all duration-300 hover:border-gold hover:text-gold-light"
+              >
+                <span>Request a Quotation</span>
+                <ArrowUpRightIcon className="h-4 w-4 text-gold transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </button>
+            </div>
           </RevealItem>
         </StaggerGroup>
 
-        <div className="mt-14 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mt-10 flex flex-col gap-3 border-t border-white/10 pt-6 text-xs text-white/50 sm:flex-row sm:items-center sm:justify-between">
           <p>
             © {new Date().getFullYear()} {site.name}. All Rights Reserved.
           </p>

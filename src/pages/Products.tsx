@@ -1,5 +1,4 @@
 import { ProductShowcaseSlider } from '../components/ProductShowcaseSlider';
-import { PdfCatalogueLibrary } from '../components/PdfCatalogueLibrary';
 import { CustomFabricCTA } from '../components/sections/CustomFabricCTA';
 import { products } from '../data/products';
 import { useSeo } from '../hooks/useSeo';
@@ -15,7 +14,6 @@ export function Products() {
     <main>
       {/* SomTexFab-Style Curved Interactive Product Showcase Slider */}
       <ProductShowcaseSlider items={products} />
-      <PdfCatalogueLibrary />
       <CustomFabricCTA />
     </main>
   );

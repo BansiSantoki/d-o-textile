@@ -94,8 +94,8 @@ export function CategoriesSection({
           />
 
           <Reveal delay={0.2}>
-            <ButtonLink to="/categories" variant="outline" size="md" className="whitespace-nowrap">
-              All Categories
+            <ButtonLink to="/products" variant="outline" size="md" className="whitespace-nowrap">
+              All Products
               <ArrowRightIcon className="h-4 w-4" />
             </ButtonLink>
           </Reveal>

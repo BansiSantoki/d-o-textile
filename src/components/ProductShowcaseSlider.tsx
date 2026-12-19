@@ -1,7 +1,6 @@
 import { useCallback, useEffect, useState } from 'react';
-import { Link } from 'react-router-dom';
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion';
-import { ArrowLeftIcon, ArrowRightIcon, ArrowUpRightIcon } from 'lucide-react';
+import { ArrowLeftIcon, ArrowRightIcon } from 'lucide-react';
 import type { Product } from '../types';
 import { useInquiry } from '../contexts/InquiryContext';
 import { WhatsAppIcon } from './WhatsAppIcon';
@@ -100,62 +99,35 @@ export function ProductShowcaseSlider({ items }: ProductShowcaseSliderProps) {
       <div className="relative z-10 mx-auto flex max-w-shell flex-col justify-between px-5 py-6 sm:px-8 sm:py-8 lg:pointer-events-none lg:min-h-[calc(100vh-78px)] lg:py-12">
         <div className="hidden lg:block" aria-hidden="true" />
 
-        {/* Left Info Block */}
+        {/* Left Actions Block: Inquiry & WhatsApp only */}
         <div className="pointer-events-auto max-w-md">
-          <AnimatePresence mode="wait">
-            <motion.div
-              key={current.id}
-              initial={{ opacity: 0, y: reduce ? 0 : 14 }}
-              animate={{ opacity: 1, y: 0 }}
-              exit={{ opacity: 0, y: reduce ? 0 : -10 }}
-              transition={{ duration: 0.4, ease: EASE }}
+          <div className="flex flex-wrap items-center gap-3">
+            <button
+              type="button"
+              onClick={() =>
+                openInquiry({
+                  product: current.name,
+                  category: current.category,
+                  gsm: current.gsm,
+                  width: current.width,
+                })
+              }
+              className="inline-flex items-center justify-center rounded border border-white/45 bg-transparent px-6 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-white transition-all duration-300 hover:border-gold hover:bg-gold hover:text-[#111]"
             >
-              <div className="space-y-1 text-[0.72rem] font-medium uppercase tracking-[0.2em] text-white/75">
-                <p>CATEGORY: {current.category}</p>
-                <p>GSM: {current.gsm}</p>
-              </div>
+              Inquiry Now
+            </button>
 
-              <h1 className="font-display mt-5 text-4xl font-bold leading-[1.08] text-white sm:text-5xl lg:text-[3.4rem]">
-                {current.name}
-              </h1>
-
-              <div className="mt-7 flex flex-wrap items-center gap-3">
-                <button
-                  type="button"
-                  onClick={() =>
-                    openInquiry({
-                      product: current.name,
-                      category: current.category,
-                      gsm: current.gsm,
-                      width: current.width,
-                    })
-                  }
-                  className="inline-flex items-center justify-center rounded border border-white/45 bg-transparent px-6 py-3 text-xs font-semibold uppercase tracking-[0.2em] text-white transition-all duration-300 hover:border-gold hover:bg-gold hover:text-[#111]"
-                >
-                  Inquiry Now
-                </button>
-
-                <Link
-                  to={`/products/${current.slug}`}
-                  className="inline-flex items-center gap-1.5 rounded border border-white/20 bg-[#111]/70 px-4 py-3 text-xs font-semibold uppercase tracking-[0.15em] text-white/90 transition-colors hover:border-white hover:text-white"
-                >
-                  Explore
-                  <ArrowUpRightIcon className="h-3.5 w-3.5" />
-                </Link>
-
-                <a
-                  href={whatsappUrl(productMessage(current))}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`WhatsApp inquiry for ${current.name}`}
-                  className="inline-flex items-center gap-1.5 rounded bg-[#1FA855] px-4 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-[#188a45]"
-                >
-                  <WhatsAppIcon className="h-3.5 w-3.5" />
-                  WhatsApp
-                </a>
-              </div>
-            </motion.div>
-          </AnimatePresence>
+            <a
+              href={whatsappUrl(productMessage(current))}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`WhatsApp inquiry for ${current.name}`}
+              className="inline-flex items-center gap-1.5 rounded bg-[#1FA855] px-5 py-3 text-xs font-semibold uppercase tracking-[0.14em] text-white transition-colors hover:bg-[#188a45]"
+            >
+              <WhatsAppIcon className="h-3.5 w-3.5" />
+              WhatsApp
+            </a>
+          </div>
         </div>
 
         {/* Bottom Controls Bar: Oval Counter (Left) + Arrows (Right) */}

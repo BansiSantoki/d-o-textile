@@ -33,16 +33,6 @@ export function CategoryCard({ category, index = 0 }: { category: Category; inde
               loading="lazy"
               className="h-full w-full object-cover object-top scale-[1.04] transition-transform duration-[900ms] ease-out group-hover:scale-[1.11]"
             />
-            <span
-              className="absolute inset-0 bg-gradient-to-t from-[#111]/85 via-transparent to-transparent"
-              aria-hidden="true"
-            />
-            <span className="text-stroke-overlay font-display absolute right-4 top-3 text-4xl font-bold transition-transform duration-500 group-hover:-translate-y-1">
-              {category.number}
-            </span>
-            <h3 className="font-display absolute bottom-3.5 left-4 right-4 truncate text-xl leading-tight text-white drop-shadow transition-colors duration-300 group-hover:text-gold-light">
-              {category.name}
-            </h3>
           </Link>
 
           <div className="mt-3.5 grid grid-cols-3 gap-1.5 sm:gap-2">

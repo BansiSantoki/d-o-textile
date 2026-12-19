@@ -5,7 +5,7 @@ import { Reveal, RevealItem, StaggerGroup } from '../Reveal';
 import { Tilt3DCard } from '../Tilt3DCard';
 import { EASE } from '../../utils/motion';
 
-const QUALITY_IMAGE = '/toWEBP/product-13.webp';
+const QUALITY_IMAGE = '/images/quality/quality-swatch.jpg';
 
 interface QualitySectionProps {
   topOffset?: boolean;

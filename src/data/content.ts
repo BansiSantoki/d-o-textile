@@ -8,7 +8,7 @@ export const manufacturingSteps: ProcessStep[] = [
   title: 'Raw Material Selection',
   description:
   'Yarn and raw material are selected against the agreed construction, with lot details recorded before production is released.',
-  image: '/images/manufacturing/raw-material.jpg'
+  image: '/images/manufacturing/step-01.jpg'
 
 },
 {
@@ -16,7 +16,7 @@ export const manufacturingSteps: ProcessStep[] = [
   title: 'Yarn & Fabric Preparation',
   description:
   'Warping and preparation are set to the approved reed–pick, keeping the construction stable through the run.',
-  image: "/toWEBP/product-06.webp"
+  image: '/images/manufacturing/step-02.jpg'
 
 },
 {
@@ -24,7 +24,7 @@ export const manufacturingSteps: ProcessStep[] = [
   title: 'Weaving / Production',
   description:
   'Fabric is produced on monitored looms, with running checks against the approved sample and specification sheet.',
-  image: "/toWEBP/product-02.webp"
+  image: '/images/manufacturing/step-03.jpg'
 
 },
 {
@@ -32,7 +32,7 @@ export const manufacturingSteps: ProcessStep[] = [
   title: 'Quality Inspection',
   description:
   'Fabric is inspected on a lit frame for construction, width, weight and visual defects before it moves forward.',
-  image: "/toWEBP/product-13.webp"
+  image: '/images/manufacturing/step-04.jpg'
 
 },
 {
@@ -40,7 +40,7 @@ export const manufacturingSteps: ProcessStep[] = [
   title: 'Finishing',
   description:
   'Finishing is applied to the agreed handle and specification, with checks against the approved reference.',
-  image: "/toWEBP/product-16.webp"
+  image: '/images/manufacturing/step-05.jpg'
 
 },
 {
@@ -48,7 +48,7 @@ export const manufacturingSteps: ProcessStep[] = [
   title: 'Packing & Dispatch',
   description:
   'Rolls are packed to the buyer’s packing instruction, marked, and coordinated for dispatch with documentation.',
-  image: "/toWEBP/product-18.webp"
+  image: '/images/manufacturing/step-06.jpg'
 
 }];
 
