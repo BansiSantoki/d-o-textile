@@ -40,7 +40,6 @@ export const navLinks = [
 { label: 'Home', to: '/' },
 { label: 'About', to: '/about' },
 { label: 'Products', to: '/products' },
-{ label: 'Categories', to: '/categories' },
 { label: 'Manufacturing', to: '/manufacturing' },
 { label: 'Quality', to: '/quality' },
 { label: 'Export', to: '/export' },
